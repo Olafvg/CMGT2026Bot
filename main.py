@@ -16,9 +16,9 @@ intents.members = True
 
 bot = commands.Bot(command_prefix='/', intents=intents)
 
-@bot.event 
-async def on_message(message):
-    await SixSeven.ping_stas(message)
+#@bot.event 
+#async def on_message(message):
+    #await SixSeven.ping_stas(message)
 
 @bot.event
 async def on_member_update(before, after):
